@@ -1,0 +1,45 @@
+topics:
+  - slug: preset
+    title: Shared Preset
+    description: The shared Renovate preset this repo maintains and managed repos extend
+    parents: []
+  - slug: supply-chain
+    title: Supply-Chain Cooldown
+    description: The 7-day minimumReleaseAge cooldown and the vulnerability-alert bypass
+    parents: [preset]
+  - slug: rate-limit
+    title: Rate-Limit Throttling
+    description: GitHub secondary rate limit throttling for PR and branch creation
+    parents: [preset]
+  - slug: automerge
+    title: Automerge Policy
+    description: Which updates the preset automerges and which stay manual
+    parents: [preset]
+  - slug: adoption
+    title: Adoption
+    description: How a managed repo adopts the shared preset
+    parents: [preset]
+  - slug: maintenance
+    title: Maintenance
+    description: How the preset itself is changed and validated
+    parents: [preset]
+  - slug: concepts
+    title: Concepts
+    description: Core vocabulary and mental models for this codebase
+    parents: []
+  - slug: architecture
+    title: Architecture
+    description: System shape, ownership, and flow of the preset
+    parents: []
+  - slug: decisions
+    title: Decisions
+    description: Architecturally meaningful choices behind the preset
+    parents: []
+  - slug: guides
+    title: Guides
+    description: Task-focused how-to guides for working with the preset
+    parents: []
+  - slug: reference
+    title: Reference
+    description: Exact lookup material for the preset
+    parents: []
